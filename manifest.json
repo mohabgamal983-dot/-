@@ -1,0 +1,18 @@
+{
+  "name": "Smart Study - الدراسات السكانية والبيئية",
+  "short_name": "Smart Study",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a192f",
+  "theme_color": "#0a192f",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230a192f'/%3E%3Cstop offset='100%25' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='110' fill='url(%23g)'/%3E%3Crect x='18' y='18' width='476' height='476' rx='95' fill='none' stroke='%23d4af37' stroke-width='14'/%3E%3Ctext x='256' y='285' font-family='Arial, sans-serif' font-size='190' font-weight='bold' fill='%23f3d266' text-anchor='middle'%3ESS%3C/text%3E%3Ctext x='256' y='385' font-family='Arial, sans-serif' font-size='44' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3ESmart Study%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

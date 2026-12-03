@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الفصل الأول - الدراسات السكانية والبيئية</title>
+  <style>
+    :root {
+      --dark-blue: #0a192f;
+      --card-bg: #112240;
+      --turquoise: #14b8a6;
+      --white: #f8fafc;
+      --gold: #d4af37;
+    }
+    * { box-sizing: border-box; font-family: Tahoma, Arial, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #050d1a;
+      color: var(--white);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+    .stage {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 9 / 16;
+      background: var(--dark-blue);
+      border: 2px solid var(--turquoise);
+      border-radius: 24px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--card-bg);
+      color: var(--turquoise);
+      border: 1px solid var(--turquoise);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: 21px;
+      line-height: 1.45;
+      margin: 14px 0 10px;
+      color: var(--white);
+    }
+    .divider {
+      height: 3px;
+      width: 80px;
+      background: var(--gold);
+      margin-bottom: 16px;
+      border-radius: 2px;
+    }
+    .bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .bullets li {
+      background: var(--card-bg);
+      border-right: 4px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    button {
+      flex: 1;
+      padding: 11px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn-next { background: var(--turquoise); color: var(--dark-blue); }
+    .btn-prev { background: var(--card-bg); color: var(--white); border: 1px solid var(--gold); }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--gold);
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div>
+      <span class="badge" id="badge"></span>
+      <h1 id="title"></h1>
+      <div class="divider"></div>
+      <ul class="bullets" id="bullets"></ul>
+    </div>
+    <div>
+      <div class="controls">
+        <button class="btn-prev" onclick="prevScene()">السابق</button>
+        <button class="btn-next" onclick="nextScene()">التالي</button>
+      </div>
+      <div class="footer" id="footer"></div>
+    </div>
+  </div>
+
+  <script>
+    const scenes = [
+      {
+        badge: "مقدمة الفصل الأول",
+        title: "السكان والبيئة: ثروة بشرية وطبيعية",
+        bullets: [
+          "الثروة البشرية: مجموع السكان في العالم بأسره",
+          "الثروة الطبيعية: المكونات المادية المحيطة بالإنسان",
+          "سلوك الإنسان يحدد أثر البيئة: خير بحسن الاستخدام أو ضرر بسوء الاستغلال"
+        ]
+      },
+      {
+        badge: "أولًا: أهمية الدراسات السكانية",
+        title: "البعد المستقبلي والناحية النظرية والعملية",
+        bullets: [
+          "نظريًا: إثراء المعرفة، خدمة العلوم الإنسانية، كشف العوامل، وفهم التاريخ",
+          "عمليًا: اتجاهات النمو، نوعية السكان، الجذب والطرد، الهرم السكاني، والموقف السياسي",
+          "احفظ للامتحان: فرّق بدقة بين النقاط النظرية الأربع والعملية الخمس"
+        ]
+      },
+      {
+        badge: "ثالثًا: أبرز المفاهيم السكانية",
+        title: "المعدل والنسبة، الإعالة، الكثافة، والهرم السكاني",
+        bullets: [
+          "المعدل: تكرار أحداث في فترة محددة | النسبة: علاقة مجموعتين من السكان",
+          "المشكلة السكانية في مصر (3 أبعاد): نمو سكاني مرتفع، عدم توازن التوزيع، انخفاض الخصائص",
+          "الهرم السكاني: موسع / متقلص / مستقر — والقطاعات: قاعدة، جسم، قمة"
+        ]
+      },
+      {
+        badge: "رابعًا: المفاهيم البيئية",
+        title: "البيئة، الأيكولوجيا، التوازن، التلوث، والوعي والتربية",
+        bullets: [
+          "البيئة (4 مجموعات) والبيئة الطبيعية (أرضي، مائي، هوائي، مجال حيوي)",
+          "الملوثات الطبيعية: براكين وتفريغ كهربائي دون تدخل الإنسان",
+          "الوعي البيئي إدراك فردي ومجتمعي، والتربية البيئية إكساب معارف واتجاهات ومهارات"
+        ]
+      }
+    ];
+
+    let idx = 0;
+    function render() {
+      const s = scenes[idx];
+      document.getElementById("badge").textContent = s.badge;
+      document.getElementById("title").textContent = s.title;
+      const ul = document.getElementById("bullets");
+      ul.innerHTML = "";
+      s.bullets.forEach((b) => {
+        const li = document.createElement("li");
+        li.textContent = b;
+        ul.appendChild(li);
+      });
+      document.getElementById("footer").textContent =
+        `الفصل الأول: السكان والبيئة  |  بطاقة ${idx + 1} من ${scenes.length}`;
+    }
+    function nextScene() { idx = (idx + 1) % scenes.length; render(); }
+    function prevScene() { idx = (idx - 1 + scenes.length) % scenes.length; render(); }
+    render();
+  </script>
+</body>
+</html>
